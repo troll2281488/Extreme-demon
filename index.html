@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Geometry Dash | Полная прогрессия до Extreme Demon</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: #0a0c18;
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            color: #eef2ff;
+            padding: 2rem 1rem;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #fff, #ff8c5a);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            text-align: center;
+            margin-bottom: 0.5rem;
+        }
+        .sub {
+            text-align: center;
+            color: #9aa5c6;
+            margin-bottom: 2rem;
+            font-size: 0.95rem;
+        }
+        .grid {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+        .difficulty-block {
+            background: rgba(18, 22, 40, 0.8);
+            border: 1px solid #2a2f4a;
+            border-radius: 1.5rem;
+            overflow: hidden;
+        }
+        .block-header {
+            padding: 1rem 1.5rem;
+            background: #0f1428;
+            border-bottom: 2px solid;
+            font-size: 1.3rem;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .easy-demon .block-header { border-bottom-color: #4cd964; }
+        .medium-demon .block-header { border-bottom-color: #ffcc00; }
+        .hard-demon .block-header { border-bottom-color: #ff9500; }
+        .insane-demon .block-header { border-bottom-color: #ff3b30; }
+        .extreme-demon .block-header { border-bottom-color: #bf5aff; }
+
+        .level-list {
+            padding: 1rem 1.5rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 0.8rem;
+        }
+        .level-item {
+            background: #0c1020;
+            border-radius: 1rem;
+            padding: 0.7rem 1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            transition: 0.1s;
+        }
+        .level-name {
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+        .level-note {
+            font-size: 0.7rem;
+            color: #b0b9e0;
+        }
+        .badge {
+            font-size: 0.7rem;
+            padding: 0.2rem 0.6rem;
+            border-radius: 30px;
+        }
+        .explain {
+            background: #11172e;
+            margin: 0 1.5rem 1.5rem 1.5rem;
+            padding: 1rem;
+            border-radius: 1rem;
+            border-left: 4px solid #ffb347;
+            font-size: 0.85rem;
+        }
+        .warning-note {
+            background: #2a1a2a;
+            border-left-color: #ff6b35;
+        }
+        footer {
+            text-align: center;
+            margin-top: 2rem;
+            font-size: 0.7rem;
+            color: #5a6285;
+        }
+        @media (max-width: 650px) {
+            .level-list { grid-template-columns: 1fr; }
+            h1 { font-size: 1.6rem; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>🎯 Geometry Dash: Путь до Extreme Demon</h1>
+    <div class="sub">4 уровня на каждую сложность. От Easy Demon до легких экстримов. С пояснениями, как переходить.</div>
+
+    <div class="grid">
+        
+        <!-- EASY DEMON (4 уровня) -->
+        <div class="difficulty-block easy-demon">
+            <div class="block-header">
+                <span>🟢 EASY DEMON</span> <span style="font-size: 0.8rem; font-weight: normal;">(первые демоны)</span>
+            </div>
+            <div class="level-list">
+                <div class="level-item"><span class="level-name">The Nightmare</span><span class="level-note">★ абсолютный старт, 5 минут</span></div>
+                <div class="level-item"><span class="level-name">The Lightning Road</span><span class="level-note">★ короткий, память</span></div>
+                <div class="level-item"><span class="level-name">Platinum Adventure</span><span class="level-note">★ очень лёгкий</span></div>
+                <div class="level-item"><span class="level-name">Shiver</span><span class="level-note">★ новый easy demon</span></div>
+            </div>
+            <div class="explain">
+                💡 <strong>Что делать:</strong> Пройди все 4. Они нужны, чтобы привыкнуть к демонической сложности. Если застреваешь — не стыдно смотреть гайды.
+            </div>
+        </div>
+
+        <!-- MEDIUM DEMON (4 уровня) -->
+        <div class="difficulty-block medium-demon">
+            <div class="block-header">
+                <span>🟡 MEDIUM DEMON</span>
+            </div>
+            <div class="level-list">
+                <div class="level-item"><span class="level-name">B</span><span class="level-note">★ идеальный medium, музыка + геймплей</span></div>
+                <div class="level-item"><span class="level-name">Sakupen Egg</span><span class="level-note">★ злой, но короткий</span></div>
+                <div class="level-item"><span class="level-name">Reanimation</span><span class="level-note">★ атмосферный, учит синхронизации</span></div>
+                <div class="level-item"><span class="level-name">Fire Temple</span><span class="level-note">★ техничный medium</span></div>
+            </div>
+            <div class="explain">
+                💡 <strong>Что делать:</strong> Учишь волну и тайминг. Sakupen Egg прокачивает скорость реакции.
+            </div>
+        </div>
+
+        <!-- HARD DEMON (4 уровня) + ключевой Nine Circles -->
+        <div class="difficulty-block hard-demon">
+            <div class="block-header">
+                <span>🔴 HARD DEMON</span>
+            </div>
+            <div class="level-list">
+                <div class="level-item"><span class="level-name">Nine Circles</span><span class="level-note">⭐ ГЛАВНЫЙ — волна на максимум</span></div>
+                <div class="level-item"><span class="level-name">Jawbreaker</span><span class="level-note">★ быстрая волна + клики</span></div>
+                <div class="level-item"><span class="level-name">Different Descent</span><span class="level-note">★ dual + память</span></div>
+                <div class="level-item"><span class="level-name">Forest Temple</span><span class="level-note">★ головоломный</span></div>
+            </div>
+            <div class="explain warning-note">
+                ⚠️ <strong>Как переходить с INSANE DEMON на Nine Circles (это Hard Demon)?</strong><br><br>
+                В Geometry Dash сложность не всегда линейна. Некоторые Insane Demon (например, Supersonic или Magma Bound) по механике сложнее, чем Nine Circles. <br><br>
+                <strong>Почему можно переходить:</strong> Nine Circles — это классика ВОЛНЫ. Если ты прошёл Insane Demon (Supersonic), то твоя волна уже на уровне 8/10. Nine Circles потребует чистой скорости и выносливости, но у тебя уже есть база. <br><br>
+                🔥 <strong>Алгоритм:</strong> Не смотри на лейбл «Hard Demon». Просто начни тренировать Nine Circles с 20% скорости в редакторе. Через 3–5 часов практики ты поймёшь, что он проще, чем тот же Supersonic. В GD рейтинг часто условный — главное твоя личная готовность.
+            </div>
+        </div>
+
+        <!-- INSANE DEMON (4 уровня) -->
+        <div class="difficulty-block insane-demon">
+            <div class="block-header">
+                <span>🌀 INSANE DEMON</span>
+            </div>
+            <div class="level-list">
+                <div class="level-item"><span class="level-name">Supersonic</span><span class="level-note">★ классика, проверка на прочность</span></div>
+                <div class="level-item"><span class="level-name">Magma Bound</span><span class="level-note">★ стремительный, волна+механики</span></div>
+                <div class="level-item"><span class="level-name">Gumshot</span><span class="level-note">★ короткий хард инсейн</span></div>
+                <div class="level-item"><span class="level-name">Poltergeist</span><span class="level-note">★ тренировка двойных секций</span></div>
+            </div>
+            <div class="explain">
+                💡 <strong>После Insane Demon ты готов к лёгким Extreme.</strong> Главное — не брать сразу Tidal Wave. Иди по списку ниже.
+            </div>
+        </div>
+
+        <!-- EXTREME DEMON (4 лёгких ED для первого экстрима) -->
+        <div class="difficulty-block extreme-demon">
+            <div class="block-header">
+                <span>🔮 EXTREME DEMON (лёгкие — бери первыми)</span>
+            </div>
+            <div class="level-list">
+                <div class="level-item"><span class="level-name">Red World</span><span class="level-note">🔥 ЛУЧШИЙ ПЕРВЫЙ ЭКСТРИМ</span></div>
+                <div class="level-item"><span class="level-name">Acu</span><span class="level-note">🔥 второй идеальный экстрим</span></div>
+                <div class="level-item"><span class="level-name">Precipitance</span><span class="level-note">★ очень лёгкий ED</span></div>
+                <div class="level-item"><span class="level-name">troll level</span><span class="level-note">★ бывший порог GDDL</span></div>
+            </div>
+            <div class="explain">
+                🎯 <strong>Что делать после Extreme Demon:</strong> Поздравляю, ты в 1% игроков. Теперь можно пробовать сложные ED (Crimson Planet, Ragnarok), но НЕ бери Tidal Wave, Cobwebs или Conical Depression — они сломают мотивацию.
+            </div>
+        </div>
+    </div>
+
+    <!-- Дополнительно: какие уровни НЕЛЬЗЯ брать на старте -->
+    <div class="difficulty-block" style="margin-top: 1rem; border-color: #ff3b30;">
+        <div class="block-header" style="border-bottom-color: #ff3b30;">
+            <span>⛔ ТОП уровней, которые НЕ СТОИТ брать новичкам (убьют время)</span>
+        </div>
+        <div class="level-list">
+            <div class="level-item"><span class="level-name">Conical Depression</span><span class="level-note">❌ худший дизайн, фейки</span></div>
+            <div class="level-item"><span class="level-name">Cobwebs</span><span class="level-note">❌ 24 фрейм-перфекта за 30 секунд</span></div>
+            <div class="level-item"><span class="level-name">SUBVERSIVE</span><span class="level-note">❌ резкий скачок сложности в конце</span></div>
+            <div class="level-item"><span class="level-name">Tidal Wave</span><span class="level-note">🌊 топ-1 — оставь для богов</span></div>
+            <div class="level-item"><span class="level-name">Thinking Space II</span><span class="level-note">❌ текущий топ-1, безумие</span></div>
+        </div>
+        <div class="explain" style="border-left-color:#ff3b30;">
+            🧠 Запомни: прохождение Red World и Acu даст тебе больше пользы, чем 1000 попыток на Tidal Wave. Сложность должна расти плавно.
+        </div>
+    </div>
+
+    <footer>
+        Geometry Dash — полная прогрессия: 4 easy → 4 medium → 4 hard (Nine Circles) → 4 insane → 4 легких extreme.<br>
+        Nine Circles проходится после Insane Demon — это нормально, просто практикуй волну на низкой скорости.
+    </footer>
+</div>
+</body>
+</html>
